@@ -1,7 +1,7 @@
 ---
 name: Feature Request
 about: Предложить новую функцию или улучшение
-title: "[FEATURE] "
+title: "[TYPE] "
 labels: enhancement
 assignees: ''
 ---
