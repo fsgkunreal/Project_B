@@ -2,6 +2,7 @@
 name: Bug Report
 about: Сообщить о найденной ошибке
 labels: bug
+title: [TYPE] 
 assignees: ''
 ---
 
