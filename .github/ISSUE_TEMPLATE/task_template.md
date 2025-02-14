@@ -1,6 +1,8 @@
 ---
 name: Task Template
 about: Шаблон для написания технического задания
+label: task
+title: "[TYPE] "
 ---
 # Техническое задание
 
