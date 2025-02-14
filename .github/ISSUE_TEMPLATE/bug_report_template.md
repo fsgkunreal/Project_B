@@ -1,7 +1,6 @@
 ---
 name: Bug Report
 about: Сообщить о найденной ошибке
-title: "[BUG] Краткое описание ошибки"
 labels: bug
 assignees: ''
 ---
