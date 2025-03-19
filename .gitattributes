@@ -1,4 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 
-Content/*
+Content/* filter=lfs diff=lfs merge=lfs -text
