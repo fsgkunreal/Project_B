@@ -3,6 +3,13 @@
 	"EngineAssociation": "5.5",
 	"Category": "",
 	"Description": "",
+	"Modules": [
+		{
+			"Name": "Project_B",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
 	"Plugins": [
 		{
 			"Name": "ModelingToolsEditorMode",
@@ -21,10 +28,6 @@
 		},
 		{
 			"Name": "AdvancedSteamSessions",
-			"Enabled": true
-		},
-		{
-			"Name": "SteamSockets",
 			"Enabled": true
 		},
 		{
