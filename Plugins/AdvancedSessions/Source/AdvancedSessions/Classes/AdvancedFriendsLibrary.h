@@ -26,6 +26,7 @@ UCLASS()
 class UAdvancedFriendsLibrary : public UBlueprintFunctionLibrary
 {
 	GENERATED_BODY()
+	static const FOnlineUserPresence GetPresence(const FUniqueNetId& Id);
 public:
 	
 	//********* Friend List Functions *************//

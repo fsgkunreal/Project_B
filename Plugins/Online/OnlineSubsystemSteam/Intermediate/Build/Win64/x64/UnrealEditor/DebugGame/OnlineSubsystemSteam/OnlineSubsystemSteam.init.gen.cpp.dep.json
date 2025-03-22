@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\development\\projects\\project_b\\plugins\\online\\onlinesubsystemsteam\\intermediate\\build\\win64\\unrealeditor\\inc\\onlinesubsystemsteam\\uht\\onlinesubsystemsteam.init.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\development\\projects\\project_b\\intermediate\\build\\win64\\x64\\project_beditor\\debuggame\\unrealed\\sharedpch.unrealed.project.nonoptimized.valapi.cpp20.inclorderunreal5_3.h.pch",
+        "Includes": [
+            "e:\\development\\projects\\project_b\\plugins\\online\\onlinesubsystemsteam\\intermediate\\build\\win64\\x64\\unrealeditor\\debuggame\\onlinesubsystemsteam\\definitions.onlinesubsystemsteam.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\development\\projects\\project_b\\plugins\\online\\onlinesubsystemsteam\\intermediate\\build\\win64\\unrealgame\\inc\\onlinesubsystemsteam\\uht\\steamnetdriver.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\development\\projects\\project_b\\intermediate\\build\\win64\\x64\\project_b\\development\\engine\\sharedpch.engine.project.valapi.cpp20.inclorderunreal5_3.h.pch",
+        "Includes": [
+            "e:\\development\\projects\\project_b\\plugins\\online\\onlinesubsystemsteam\\intermediate\\build\\win64\\x64\\unrealgame\\development\\onlinesubsystemsteam\\definitions.onlinesubsystemsteam.h",
+            "e:\\development\\projects\\project_b\\plugins\\online\\onlinesubsystemsteam\\source\\classes\\steamnetdriver.h",
+            "e:\\development\\ue\\ue_5.5\\engine\\plugins\\online\\onlinesubsystemutils\\source\\onlinesubsystemutils\\classes\\ipnetdriver.h",
+            "e:\\development\\ue\\ue_5.5\\engine\\source\\runtime\\core\\public\\containers\\circularqueue.h",
+            "e:\\development\\ue\\ue_5.5\\engine\\source\\runtime\\sockets\\public\\socketsubsystem.h",
+            "e:\\development\\ue\\ue_5.5\\engine\\source\\runtime\\sockets\\public\\addressinfotypes.h",
+            "e:\\development\\ue\\ue_5.5\\engine\\source\\runtime\\core\\public\\containers\\spscqueue.h",
+            "e:\\development\\ue\\ue_5.5\\engine\\plugins\\online\\onlinesubsystemutils\\intermediate\\build\\win64\\unrealgame\\inc\\onlinesubsystemutils\\uht\\ipnetdriver.generated.h",
+            "e:\\development\\projects\\project_b\\plugins\\online\\onlinesubsystemsteam\\intermediate\\build\\win64\\unrealgame\\inc\\onlinesubsystemsteam\\uht\\steamnetdriver.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
