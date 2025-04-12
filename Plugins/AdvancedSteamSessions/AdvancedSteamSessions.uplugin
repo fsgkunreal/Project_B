@@ -27,15 +27,11 @@
 			"Enabled": true
 		},
 		{
-			"Name": "OnlineSubsystemSteam",
+			"Name": "SteamIntegrationKit",
 			"Enabled": true
 		},
 		{
 			"Name": "OnlineSubsystemUtils",
-			"Enabled": true
-		},
-		{
-			"Name": "SteamShared",
 			"Enabled": true
 		}
 	]
