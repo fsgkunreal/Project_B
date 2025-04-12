@@ -76,3 +76,4 @@ DerivedDataCache/*
 !Content/*
 
 SteamBuilds/*
+Config/DefaultEditor.ini
